@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 430" role="img" aria-labelledby="title description">
+  <title id="title">মঙ্গল ঘট, আম্রপল্লব, নারকেল ও প্রদীপ</title>
+  <desc id="description">সোনালি অলংকরণযুক্ত লাল মাটির ঘটের ওপরে নারকেল ও সবুজ আমপাতা, পাশে জ্বলন্ত প্রদীপ।</desc>
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b8cd68" />
+      <stop offset=".38" stop-color="#4f8437" />
+      <stop offset="1" stop-color="#173d27" />
+    </linearGradient>
+    <radialGradient id="coconut" cx=".35" cy=".28" r=".75">
+      <stop stop-color="#e6c891" />
+      <stop offset=".56" stop-color="#9f6941" />
+      <stop offset="1" stop-color="#49301f" />
+    </radialGradient>
+    <linearGradient id="pot" x1="0" y1=".1" x2="1" y2=".6">
+      <stop stop-color="#5a130e" />
+      <stop offset=".2" stop-color="#c34620" />
+      <stop offset=".48" stop-color="#f0a044" />
+      <stop offset=".72" stop-color="#a92b16" />
+      <stop offset="1" stop-color="#4d100d" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff0a7" />
+      <stop offset=".32" stop-color="#bd8730" />
+      <stop offset=".62" stop-color="#f9d979" />
+      <stop offset="1" stop-color="#81501b" />
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#ed4b10" />
+      <stop offset=".48" stop-color="#ffb629" />
+      <stop offset="1" stop-color="#fff6bb" />
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffd36b" stop-opacity=".6" />
+      <stop offset="1" stop-color="#ffd36b" stop-opacity="0" />
+    </radialGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.7">
+      <feGaussianBlur stdDeviation="7" />
+    </filter>
+    <filter id="softGlow" x="-.8" y="-.8" width="2.6" height="2.6">
+      <feGaussianBlur stdDeviation="9" />
+    </filter>
+    <filter id="potTexture" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="12" />
+      <feColorMatrix values="0 0 0 0 .45 0 0 0 0 .15 0 0 0 0 .04 0 0 0 .16 0" />
+      <feBlend in="SourceGraphic" mode="multiply" />
+    </filter>
+    <clipPath id="potShape">
+      <path d="M170 176h140l-8 39c56 27 82 79 56 135-57 48-179 48-236 0-26-56 0-108 56-135z" />
+    </clipPath>
+  </defs>
+
+  <ellipse cx="237" cy="381" rx="162" ry="25" fill="#38231a" opacity=".22" filter="url(#shadow)" />
+
+  <g stroke="#24522e" stroke-width="2">
+    <path d="M238 176C190 124 142 88 83 72c28 53 73 91 155 112z" fill="url(#leaf)" />
+    <path d="M239 174C214 111 195 61 182 24c-7 58 8 111 48 164z" fill="url(#leaf)" />
+    <path d="M240 174c8-65 19-114 37-155 11 64-1 116-30 159z" fill="url(#leaf)" />
+    <path d="M241 178c37-58 83-94 149-108-31 55-79 93-149 118z" fill="url(#leaf)" />
+    <path d="M237 180C169 165 118 150 63 126c47 54 100 78 173 75z" fill="url(#leaf)" />
+    <g fill="none" stroke="#d4df8a" stroke-width="1.6" opacity=".7">
+      <path d="M238 180 92 77M238 180 184 35M241 180l34-145M242 183 371 78M235 196 70 132" />
+      <path d="m151 119 27-4m-19 18 31-4m-7-55 18 8m-14-26 20 9m47 38 14-13m-10 34 22-18m38 12 20-7m-210 30-22-12" />
+    </g>
+  </g>
+
+  <g>
+    <path d="M202 127c-12-22 8-55 38-59 30 4 50 37 38 59-7 16-21 25-38 25s-31-9-38-25z" fill="url(#coconut)" stroke="#654329" stroke-width="3" />
+    <path d="M211 113c16-21 40-30 62-22M207 126c18-12 42-19 68-16M218 139c16-6 34-8 51-6" fill="none" stroke="#f1d8a6" stroke-width="2" opacity=".55" />
+    <path d="M226 81c-6 19-9 37-8 56m27-67c-3 24-3 42 0 61m20-52c-8 21-11 38-10 54" fill="none" stroke="#553720" stroke-width="2" opacity=".65" />
+    <circle cx="238" cy="132" r="3" fill="#38251a" />
+    <circle cx="252" cy="132" r="3" fill="#38251a" />
+  </g>
+
+  <path d="M170 176h140l-8 39c56 27 82 79 56 135-57 48-179 48-236 0-26-56 0-108 56-135z" fill="url(#pot)" stroke="#682014" stroke-width="5" />
+  <path d="M170 176h140l-8 39c-41 18-83 18-124 0z" fill="#75180f" stroke="#e8bf57" stroke-width="4" />
+  <path d="M164 174q76-15 152 0l-4 12q-72 14-144 0z" fill="url(#gold)" stroke="#744719" stroke-width="2" />
+  <path d="M169 209q71 20 142 0m-197 130q85 38 170 0" fill="none" stroke="url(#gold)" stroke-width="8" />
+  <path d="M169 209q71 20 142 0m-197 130q85 38 170 0" fill="none" stroke="#fff1a7" stroke-width="1.5" opacity=".8" />
+  <g clip-path="url(#potShape)" filter="url(#potTexture)" opacity=".55">
+    <path d="M88 180h304v178H88z" fill="#a83c1e" />
+  </g>
+  <g fill="url(#gold)" stroke="#754314" stroke-width="1">
+    <path d="M240 238c-22 19-25 43 0 59 25-16 22-40 0-59zm0 10 5 17-5 10-5-10z" />
+    <circle cx="240" cy="300" r="5" />
+    <path d="M132 274q15-24 29 0-14 24-29 0zm187 0q15-24 29 0-14 24-29 0z" />
+    <circle cx="240" cy="229" r="3" />
+    <circle cx="142" cy="338" r="3" />
+    <circle cx="338" cy="338" r="3" />
+  </g>
+  <g fill="none" stroke="#f9dc82" stroke-width="2" opacity=".82">
+    <path d="M145 266q14-17 28 0m-28 15q14 17 28 0m134-15q14-17 28 0m-28 15q14 17 28 0" />
+    <path d="M212 327q28 21 56 0m-44 10q16 12 32 0" />
+  </g>
+  <path d="M123 253c7-21 19-35 33-43m-34 134c4 13 13 22 26 29" fill="none" stroke="#ffd28a" stroke-width="5" opacity=".38" />
+
+  <g transform="translate(355 300)">
+    <ellipse cx="44" cy="72" rx="67" ry="47" fill="url(#glow)" filter="url(#softGlow)" />
+    <path d="M4 57q40 37 80 0l-8 22H12z" fill="url(#gold)" stroke="#73420f" stroke-width="3" />
+    <path d="M0 56q44 20 88 0-7 19-44 21Q7 75 0 56z" fill="url(#pot)" stroke="#7b3512" stroke-width="2" />
+    <ellipse cx="44" cy="56" rx="43" ry="9" fill="#7b3512" stroke="#efc75c" stroke-width="2" />
+    <path d="M44 54c-19-20-4-38 1-54 16 22 17 39-1 54z" fill="#ffb229" filter="url(#softGlow)" opacity=".8" />
+    <path d="M44 54c-10-13-3-26 1-37 10 14 9 27-1 37z" fill="url(#flame)" />
+    <path d="M10 58q34 12 68 0" fill="none" stroke="#fff0a0" stroke-width="2" />
+  </g>
+</svg>
